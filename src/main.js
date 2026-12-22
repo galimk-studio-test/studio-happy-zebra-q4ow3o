@@ -5,7 +5,7 @@ if (!app) throw new Error('Widget root is missing');
 
 const heading = document.createElement('h1');
 heading.className = 'heading';
-heading.textContent = 'Studio One';
+heading.textContent = 'Recovered';
 
 const loadingPanel = document.createElement('div');
 loadingPanel.className = 'state-panel loading-panel';
@@ -69,7 +69,7 @@ function showState(state) {
 }
 
 function applyThemeColor() {
-    const color = getComputedStyle(document.documentElement).getPropertyValue('--brand-blue').trim();
+    const color = getComputedStyle(document.documentElement).getPropertyValue('--brand-green').trim();
     if (color) heading.style.color = color;
 }
 
