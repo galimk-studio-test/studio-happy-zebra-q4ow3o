@@ -5,7 +5,7 @@ if (!app) throw new Error('Widget root is missing');
 
 const heading = document.createElement('h1');
 heading.className = 'heading';
-heading.textContent = 'Recovered';
+heading.textContent = 'Restored';
 
 const loadingPanel = document.createElement('div');
 loadingPanel.className = 'state-panel loading-panel';
